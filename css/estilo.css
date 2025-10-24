@@ -1,0 +1,186 @@
+
+*{/*o atributo * na computação quer dizer tudo ou qualquer coisa*/
+    margin: 0px;
+    padding: 0px;
+ }/*quando definimos esse atribututo no css quer dizer que estamos zerando todas as margens da página*/
+ 
+ body{
+    font-family: 'calibri',helvetica,arial;/*ao usarmos aspas simples estamos dizendo ao navegador que essa será a fonte pricipal*/
+ }
+ 
+ header{
+    width: 100%;
+    position: fixed; /*esse atributo deixa a div fixa na tela*/
+ }
+ 
+ /*##### MENU #####*/
+    .menuimg{
+        float: left;
+    }
+ 
+    nav{
+        background-color: #e28f2e;
+        font-size: 19px;
+        height: 70px;
+    }
+ 
+    nav ul{
+        list-style-type: none;
+    }
+ 
+    nav ul li{
+        float: left;
+        margin-left: 15px;
+        padding: 5px 10px 5px 10px;
+        color: white;
+        font-weight: bold;
+        line-height: 3.15;/* esse atributo é padrão para menus, ele tem uma unidade de medida própia que geralmente é de 1 line-height=15px*/
+    }
+ 
+    nav ul .BOTÃO:hover{/* é um atributo que deixa o item com uma cor especifica quando passamos o mouse em cima dele*/
+        background-color: rgba(255, 255, 255, 0.2);
+       
+    }
+ 
+    /*##### CONTEUDO  #####*/
+ 
+    #banner{
+        margin-top: 70px;
+    }
+ 
+    main{
+        width: 1000px;
+        height: auto;
+        margin: 0 auto;
+        overflow-x: auto;
+    }
+ 
+.textohome{
+    text-align: left;
+    margin-bottom: 20px;
+}
+ 
+.fotoshome{
+    float: left;
+    width: 50%;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+ 
+    /*##### RODAPÉ #####*/
+ 
+footer{
+    width: 100%;
+    background-color: #e28f2e;
+    color: white;
+    text-align: center;
+    padding: 100px 0px;
+}
+    /*#####     SOBRE    #####*/
+ 
+    .fotos_sobre{
+        float: left;
+        width: 20%;
+        height: 160px;
+}
+ 
+.texto_sobre{
+    width: 80%;
+    height: 140px;
+    float: left;
+    text-align:justify ;
+}
+ 
+.fotos{
+    float: right;
+    height: 160px;
+}
+ 
+.texto{
+    width: 60%;
+    height: 140px;
+    float: left;
+    text-align: justify;
+}
+ 
+/* ##### CONTATO #####*/
+ 
+#mapa{
+    padding-top: 70px;
+}
+ 
+#info{
+    width: 400px;
+    height: auto;
+    float: left;
+}
+ 
+.formulario{
+    width: 600px;
+    float: right;
+ 
+}
+ 
+.formulario label{
+    font-size: 18px;
+}
+ 
+.formulario div input{
+    width: 595px;
+    height: 32px;
+    background-color: #fae5cc;
+    border: 1px solid #fae5cc;
+}
+ 
+.formulario div textarea{
+    width: 595px;
+    height: 32px;
+    background-color: #fae5cc;
+    border: 1px solid #fae5cc;
+    resize: none;
+}
+.formulario .BOTAO{
+    width: 100px;
+    right: 35px;
+    color: white;
+    font-size: 16px;
+    float: right;
+    margin: 15px 0px 20px 15px;
+}
+ 
+#ENVIAR{
+    background-color: #52883f  ;
+    border: #8bac7f;
+    border-radius: 5px;
+}
+ 
+#LIMPAR{
+    background-color: red;
+    border: rgb(245, 23, 56)
+    border-radius: 15px;
+ 
+}
+ 
+/*#### PÁGINA DE OBRIGADO ####*/
+ 
+.formulario h2{
+    text-align: center;
+    color: #e28f2e;
+    margin: 40px 0px;
+}
+ 
+/*#### CONTATO ####*/
+
+.titulogaleria{
+    font-size: 24px;
+    text-align: center;
+    margin-top: 10px;
+    }
+
+    figure{
+        text-align: center;
+    }
+
+    figure img{
+        padding: 15px;
+    }
